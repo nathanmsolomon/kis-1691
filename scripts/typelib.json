@@ -1,0 +1,31 @@
+{
+ "name": "kis",
+ "description": "Reconstructed from the Florentine founts of Nicholas Kis in Magalotti's Saggi di naturali esperienze (Florence, Cecchi, 1691), Bayerische Staatsbibliothek copy. Each glyph is the registered average of every impression; spacing solved from printed neighbours.",
+ "win_meta": true,
+ "ascii_names": true,
+ "min_area": 12,
+ "drop_extra_lines": true,
+ "min_book": 5,
+ "below": 0.36,
+ "medoid_ref": false,
+ "per_letter_rng": false,
+ "avg_jobs": 1,
+ "align_jobs": 1,
+ "split_half": true,
+ "sb_mode": "scale",
+ "median_capital": false,
+ "unseen_median": false,
+ "fix_degenerate": null,
+ "check_build": true,
+ "check_glyphs": true,
+ "check_refs": {},
+ "_why": "Settings of the shared type-revival library for this project (read by typelib_profile.py).",
+ "release": {
+  "version": "1.000",
+  "url": "https://github.com/nathanmsolomon/kis-1691",
+  "rfn": "Kis 1691",
+  "describe_clean": "Reconstructed from the Florentine founts attributed to Nicholas Kis (Miklos Totfalusi Kis, 1650-1702) in Magalotti's Saggi di naturali esperienze (Florence, Cecchi, 1691), Bayerische Staatsbibliothek copy (MDZ bsb10944270). Each glyph is the registered average of its printed impressions; spacing is solved from printed neighbours. Letters without reliable impressions are left out. 1000 units = the measured body.",
+  "describe_impression": "Reconstructed from the Florentine founts attributed to Nicholas Kis (Miklos Totfalusi Kis, 1650-1702) in Magalotti's Saggi di naturali esperienze (Florence, Cecchi, 1691), Bayerische Staatsbibliothek copy (MDZ bsb10944270). Each glyph is one typical real impression, with its ink spread. Letters without reliable impressions are left out. 1000 units = the measured body.",
+  "short": []
+ }
+}

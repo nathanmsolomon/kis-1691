@@ -1,0 +1,109 @@
+# Kis 1691
+
+Digital reconstructions of the text roman and italic of Lorenzo Magalotti's *Saggi di
+naturali esperienze fatte nell'Accademia del Cimento* (Florence: Giovanni Filippo Cecchi,
+1691), a folio set in founts attributed to **Nicholas Kis** (Miklós Tótfalusi Kis,
+1650–1702), the Hungarian punchcutter who worked in Amsterdam in the 1680s. The fonts are
+built from impressions of the real type in the Bayerische Staatsbibliothek copy of the book,
+not redrawn.
+
+![Specimen](specimen/specimen1.png)
+
+## The fonts
+
+| Family | Style | Fount | Body (line pitch) | Glyphs | Fidelity: font vs print (print vs print) |
+|---|---|---|---|---|---|
+| Kis 1691 | Regular | Saggi text roman | ~23.8 pt | 60 | **0.886** (0.848) |
+| | Italic | Saggi text italic | ~23.7 pt | 54 | **0.878** (0.829) |
+
+Each style comes in two versions:
+
+- **Kis 1691**: the shape of the type itself, estimated by registering and averaging every
+  impression of each letter in the harvested pages.
+- **Kis 1691 Impression**: one real, typical impression of each sort, as it printed, with
+  its ink spread and wear.
+
+Fidelity is the median overlap (IoU) between each letter of the font and its printed
+impressions; in both fonts it beats the overlap of the impressions with each other.
+
+## Partial fonts, on purpose
+
+The fonts are built from fifteen 12-line blocks of one book: nine pages of the main text
+(roman) and six pages of the index (italic). Nothing is invented: a letter is in a font
+only when real impressions of it exist in those blocks. The catalogue
+([specimen/Kis1691_catalogue.pdf](specimen/Kis1691_catalogue.pdf)) shows every glyph, the
+number of impressions it was averaged from, and what each font lacks.
+
+- **Roman:** lower case without j, k, w, x, y (rare or absent in Italian); capitals A–V
+  without J (J and W do not occur in the harvested text); à è ì ò ù; long s with ſi, ſſ,
+  ſſi, ſt, fi; , . ; : ? - ’. **No figures.**
+- **Italic:** the same lower case; à è ò ù; capitals A, C, F, G, M, T, V only; &; ſi, ſſi,
+  ſt, ff, fi; , . ; - ’. Its figures are the **roman** oldstyle figures, which the book sets in
+  italic text (the fount has no italic figures of its own), so they are upright in an
+  italic font.
+- Weakest letters: the italic figure 3 (0.67), K (one impression), and the italic & and G
+  (one impression each). The & is placed by hand from its single impression (see
+  DOCUMENTATION.md).
+
+## Using the fonts
+
+- The body is the measured line pitch. Set the fonts at about 24 pt to match the book at
+  actual size; they also work as text at smaller sizes.
+- Long s: type ſ (U+017F). The ligatures ſi, ſſ, ſſi, ſt, ff and fi, where a font has
+  them, come from typing their letters (standard ligatures on).
+- In Microsoft Word, Font > Advanced > Ligatures: All.
+- Punctuation keeps the book's spacing. The compositor often set a thin space before a
+  comma or full stop, and the fonts measured it: the roman comma and full stop carry
+  about a sixth of an em on their left. Type them straight after the word (no space) to
+  get the book's look.
+
+## Installing
+
+Download the fonts from the **Releases** page: one zip of TrueType fonts, one of OpenType,
+each with installation notes. Install **one** of the two sets, not both: they share font
+names.
+
+- **Microsoft Word and Office: use `fonts/ttf/`** (TrueType outlines). Word on Windows does
+  not lay out OpenType fonts with CFF outlines correctly.
+- **Everything else (InDesign, Affinity, LibreOffice, macOS, the web): `fonts/`** (OpenType,
+  CFF outlines). These are the reference versions.
+
+## Repository
+
+- `fonts/`: the four OpenType (CFF) fonts; `fonts/ttf/`: the same with TrueType outlines.
+- `specimen/`: a specimen and the catalogue, with their Typst sources.
+- `DOCUMENTATION.md`: the source, the attribution, the pipeline, decisions and checks.
+- `EXTENDING.md`: how to rebuild the fonts or add pages.
+- `scripts/`, `configs/`, `transcriptions/`: the complete pipeline (Python), the block
+  settings and the hand-checked transcriptions; `start/saggi_italic/`: the italic's
+  hand-checked starting templates.
+- The scans are not redistributed: `scripts/fetch_sources.py` downloads the fifteen pages
+  from the Münchener DigitalisierungsZentrum and cuts the exact blocks used.
+
+## Why "Kis 1691"
+
+The fonts are named after the punchcutter they are attributed to and the book they come
+from. Kis's Amsterdam types are best known through the "Janson" revivals (Stempel,
+Linotype, Monotype and others); these fonts are unrelated to any of them, and the Florence
+founts are not the same punches as the Leipzig/Stempel "Janson" materials (see
+DOCUMENTATION.md).
+
+## Changes
+
+- **1.0** (December 2026): first release, the Saggi text roman and italic.
+
+## Credits
+
+Scans: **Bayerische Staatsbibliothek München**, Münchener DigitalisierungsZentrum
+(`bsb10944270`; rights statement *No Copyright – Non-Commercial Use Only*, which applies to
+the scans: they are not included here). Attribution after Harry Carter and George Buday,
+"Nicholas Kis and the Janson types" (*Gutenberg-Jahrbuch* 1957).
+
+Made with the same pipeline as [Caslon 1734](https://github.com/nathanmsolomon/caslon-1734),
+[Colines Gros-romain](https://github.com/nathanmsolomon/colines-1531) and
+[Christoffel 1768](https://github.com/nathanmsolomon/christoffel-1768).
+
+## Licence
+
+Fonts: [SIL Open Font License 1.1](OFL.txt), Reserved Font Name "Kis 1691".
+Code and documentation: [MIT](LICENSE).

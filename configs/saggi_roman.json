@@ -1,0 +1,91 @@
+{
+ "name": "saggi_roman",
+ "family": "Kis Saggi",
+ "style": "Roman",
+ "trans": {
+  "0": "transcriptions/saggi_roman_p048.txt",
+  "1": "transcriptions/saggi_roman_p018.txt",
+  "2": "transcriptions/saggi_roman_p246.txt",
+  "3": "transcriptions/saggi_roman_p086.txt",
+  "4": "transcriptions/saggi_roman_p242.txt",
+  "5": "transcriptions/saggi_roman_p236.txt",
+  "6": "transcriptions/saggi_roman_p195.txt",
+  "7": "transcriptions/saggi_roman_p055.txt",
+  "8": "transcriptions/saggi_roman_p155.txt"
+ },
+ "boxes": {
+  "0": [
+   0,
+   0,
+   4212,
+   2482
+  ],
+  "1": [
+   0,
+   0,
+   4129,
+   2506
+  ],
+  "2": [
+   0,
+   0,
+   4129,
+   2518
+  ],
+  "3": [
+   0,
+   0,
+   4129,
+   2412
+  ],
+  "4": [
+   0,
+   0,
+   4094,
+   2419
+  ],
+  "5": [
+   0,
+   0,
+   4176,
+   2494
+  ],
+  "6": [
+   0,
+   0,
+   4160,
+   2518
+  ],
+  "7": [
+   0,
+   0,
+   4129,
+   2513
+  ],
+  "8": [
+   0,
+   0,
+   4087,
+   2489
+  ]
+ },
+ "images": {
+  "0": "work/blocks/saggi_roman_p048.png",
+  "1": "work/blocks/saggi_roman_p018.png",
+  "2": "work/blocks/saggi_roman_p246.png",
+  "3": "work/blocks/saggi_roman_p086.png",
+  "4": "work/blocks/saggi_roman_p242.png",
+  "5": "work/blocks/saggi_roman_p236.png",
+  "6": "work/blocks/saggi_roman_p195.png",
+  "7": "work/blocks/saggi_roman_p055.png",
+  "8": "work/blocks/saggi_roman_p155.png"
+ },
+ "ntext": 12,
+ "no_alpha_merge": true,
+ "rounds": 3,
+ "synth": "ſi:ſ+i,ſſ:ſ+ſ,ſt:ſ+t,ſſi:ſ+ſ+i,fi:f+i",
+ "_note": "Pilot Nov 19 2026. Text roman of Magalotti, Saggi di naturali esperienze (Florence, Cecchi 1691), BSB copy (bsb10944270, IIIF full size), census clusters c18-c21. Three 12-line blocks from pages 48, 18, 246 (canvas numbers), each its own text; cut at ppi 255 (an estimate: the scan's true ppi is unknown), i.e. x2.353 to the 600 ppi working scale. Transcribed by eye; {LIG:w} = doubtful word. Nov 20: added p086 and p242 (capitals A-G, F, M, P, S).",
+ "width_cuts": true,
+ "_width_cuts_why": "Nov 21: tight word spaces (in D ., dentro,, la ve-) slid whole lines in the gap-based word breaks; fitted to word widths as in Van Dijck.",
+ "_note_dec1": "Dec 1 2026: blocks p236, p195, p055, p155 added for the missing capitals (H I K L O Q T V), found with the MDZ hOCR."
+}

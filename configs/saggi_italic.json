@@ -1,0 +1,71 @@
+{
+ "name": "saggi_italic",
+ "family": "Kis Saggi",
+ "style": "Italic",
+ "trans": {
+  "0": "transcriptions/saggi_italic_p300.txt",
+  "1": "transcriptions/saggi_italic_p301.txt",
+  "2": "transcriptions/saggi_italic_p302.txt",
+  "3": "transcriptions/saggi_italic_p303.txt",
+  "4": "transcriptions/saggi_italic_p310.txt",
+  "5": "transcriptions/saggi_italic_p311.txt"
+ },
+ "images": {
+  "0": "work/blocks/saggi_italic_p300.png",
+  "1": "work/blocks/saggi_italic_p301.png",
+  "2": "work/blocks/saggi_italic_p302.png",
+  "3": "work/blocks/saggi_italic_p303.png",
+  "4": "work/blocks/saggi_italic_p310.png",
+  "5": "work/blocks/saggi_italic_p311.png"
+ },
+ "boxes": {
+  "0": [
+   0,
+   0,
+   4881,
+   2419
+  ],
+  "1": [
+   0,
+   0,
+   4890,
+   2409
+  ],
+  "2": [
+   0,
+   0,
+   4869,
+   2452
+  ],
+  "3": [
+   0,
+   0,
+   4881,
+   2419
+  ],
+  "4": [
+   0,
+   0,
+   4868,
+   2447
+  ],
+  "5": [
+   0,
+   0,
+   4853,
+   2440
+  ]
+ },
+ "ntext": 12,
+ "no_alpha_merge": true,
+ "rounds": 3,
+ "slant": 18.0,
+ "synth": "ſi:ſ+i,ſſ:ſ+ſ,ſt:ſ+t,ſſi:ſ+ſ+i,fi:f+i,ff:f+f",
+ "_note": "Nov 20 2026. 24 pt text italic of the Saggi 1691 (BSB copy), census cluster c17, from the index (canvas pages 300, 301, 302). Cut at ppi 255 (estimate). Slant 18 = census median for c17. Figures in these lines are roman oldstyle figures set in the italic (no italic figures). {LIG:w} = word with a sort the pipeline has no name for (swash B, the s-s ligature, the looped st) or doubtful.",
+ "width_cuts": true,
+ "_width_cuts_why": "Nov 21: tight word spaces (in D ., dentro,, la ve-) slid whole lines in the gap-based word breaks; fitted to word widths as in Van Dijck.",
+ "_slant_fix": "Nov 24: blocks were cut with slant 0, so templates were traced slanted and the build leaned them again (double slant; proof dx +17 px). Blocks now sheared upright by 18 deg in blocks.json.",
+ "skip_segment": true,
+ "start_avg": "start/saggi_italic",
+ "_start_why": "Nov 25: gap segmentation (round 0) cut 'qu' as q, and later rounds kept it. Round 1 starts from the Nov 25 avg3 with q trimmed at the gap before u's first stroke and s removed (its only copies, 's’', are now {LIG:s’})."
+}

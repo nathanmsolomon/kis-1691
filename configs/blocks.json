@@ -1,0 +1,400 @@
+{
+ "saggi_roman_p048": {
+  "src": "sources/raw/bsb10944270/page0048.jpg",
+  "box": [
+   690,
+   420,
+   2480,
+   1475
+  ],
+  "ppi": 255,
+  "rotate": "auto",
+  "slant": 0,
+  "blank": [],
+  "out": "work/blocks/saggi_roman_p048.png",
+  "blank_post": [
+   [
+    0,
+    0,
+    5000,
+    32
+   ],
+   [
+    0,
+    0,
+    30,
+    3000
+   ]
+  ]
+ },
+ "saggi_roman_p018": {
+  "src": "sources/raw/bsb10944270/page0018.jpg",
+  "box": [
+   685,
+   495,
+   2440,
+   1560
+  ],
+  "ppi": 255,
+  "rotate": "auto",
+  "slant": 0,
+  "blank": [],
+  "out": "work/blocks/saggi_roman_p018.png",
+  "blank_post": [
+   [
+    0,
+    0,
+    5000,
+    32
+   ]
+  ]
+ },
+ "saggi_roman_p246": {
+  "src": "sources/raw/bsb10944270/page0246.jpg",
+  "box": [
+   685,
+   450,
+   2440,
+   1520
+  ],
+  "ppi": 255,
+  "rotate": "auto",
+  "slant": 0,
+  "blank": [],
+  "out": "work/blocks/saggi_roman_p246.png",
+  "blank_post": [
+   [
+    0,
+    0,
+    5000,
+    32
+   ],
+   [
+    0,
+    2440,
+    5000,
+    2600
+   ],
+   [
+    0,
+    0,
+    30,
+    3000
+   ]
+  ]
+ },
+ "saggi_roman_p086": {
+  "src": "sources/raw/bsb10944270/page0086.jpg",
+  "box": [
+   715,
+   2510,
+   2470,
+   3535
+  ],
+  "ppi": 255,
+  "rotate": "auto",
+  "slant": 0,
+  "blank": [],
+  "out": "work/blocks/saggi_roman_p086.png",
+  "blank_post": [
+   [
+    0,
+    0,
+    5000,
+    32
+   ]
+  ]
+ },
+ "saggi_roman_p242": {
+  "src": "sources/raw/bsb10944270/page0242.jpg",
+  "box": [
+   700,
+   2262,
+   2440,
+   3290
+  ],
+  "ppi": 255,
+  "rotate": "auto",
+  "slant": 0,
+  "blank": [
+   [
+    700,
+    2965,
+    726,
+    3020
+   ],
+   [
+    700,
+    3050,
+    722,
+    3095
+   ]
+  ],
+  "out": "work/blocks/saggi_roman_p242.png",
+  "blank_post": [
+   [
+    0,
+    0,
+    5000,
+    30
+   ],
+   [
+    0,
+    2385,
+    5000,
+    2600
+   ]
+  ]
+ },
+ "saggi_italic_p300": {
+  "src": "sources/raw/bsb10944270/page0300.jpg",
+  "box": [
+   680,
+   600,
+   2420,
+   1628
+  ],
+  "ppi": 255,
+  "rotate": "auto",
+  "slant": 18.0,
+  "blank": [
+   [
+    2050,
+    595,
+    2200,
+    625
+   ],
+   [
+    700,
+    1612,
+    1400,
+    1640
+   ]
+  ],
+  "out": "work/blocks/saggi_italic_p300.png",
+  "blank_post": [
+   [
+    0,
+    0,
+    6000,
+    20
+   ],
+   [
+    0,
+    2385,
+    4144,
+    2600
+   ],
+   [
+    4254,
+    2385,
+    5844,
+    2600
+   ]
+  ]
+ },
+ "saggi_italic_p301": {
+  "src": "sources/raw/bsb10944270/page0301.jpg",
+  "box": [
+   215,
+   670,
+   1960,
+   1694
+  ],
+  "ppi": 255,
+  "rotate": "auto",
+  "slant": 18.0,
+  "blank": [
+   [
+    600,
+    660,
+    700,
+    688
+   ],
+   [
+    1620,
+    660,
+    1680,
+    690
+   ]
+  ],
+  "out": "work/blocks/saggi_italic_p301.png",
+  "blank_post": [
+   [
+    0,
+    0,
+    6000,
+    25
+   ]
+  ]
+ },
+ "saggi_italic_p302": {
+  "src": "sources/raw/bsb10944270/page0302.jpg",
+  "box": [
+   690,
+   418,
+   2420,
+   1460
+  ],
+  "ppi": 255,
+  "rotate": "auto",
+  "slant": 18.0,
+  "blank": [],
+  "out": "work/blocks/saggi_italic_p302.png",
+  "blank_post": [
+   [
+    0,
+    0,
+    6000,
+    15
+   ]
+  ]
+ },
+ "saggi_roman_p236": {
+  "src": "sources/raw/bsb10944270/page0236.jpg",
+  "box": [
+   715,
+   812,
+   2490,
+   1872
+  ],
+  "ppi": 255,
+  "rotate": "auto",
+  "slant": 0,
+  "out": "work/blocks/saggi_roman_p236.png",
+  "blank_post": [
+   [
+    0,
+    0,
+    6000,
+    81
+   ]
+  ]
+ },
+ "saggi_roman_p195": {
+  "src": "sources/raw/bsb10944270/page0195.jpg",
+  "box": [
+   130,
+   520,
+   1898,
+   1590
+  ],
+  "ppi": 255,
+  "rotate": "auto",
+  "slant": 0,
+  "out": "work/blocks/saggi_roman_p195.png",
+  "blank_post": [
+   [
+    0,
+    0,
+    6000,
+    56
+   ]
+  ]
+ },
+ "saggi_roman_p055": {
+  "src": "sources/raw/bsb10944270/page0055.jpg",
+  "box": [
+   150,
+   1262,
+   1905,
+   2330
+  ],
+  "ppi": 255,
+  "rotate": "auto",
+  "slant": 0,
+  "out": "work/blocks/saggi_roman_p055.png",
+  "blank_post": [
+   [
+    0,
+    0,
+    6000,
+    93
+   ]
+  ]
+ },
+ "saggi_roman_p155": {
+  "src": "sources/raw/bsb10944270/page0155.jpg",
+  "box": [
+   165,
+   1092,
+   1902,
+   2150
+  ],
+  "ppi": 255,
+  "rotate": "auto",
+  "slant": 0,
+  "out": "work/blocks/saggi_roman_p155.png",
+  "blank_post": [
+   [
+    0,
+    0,
+    6000,
+    78
+   ]
+  ]
+ },
+ "saggi_italic_p303": {
+  "src": "sources/raw/bsb10944270/page0303.jpg",
+  "box": [
+   190,
+   1372,
+   1930,
+   2400
+  ],
+  "ppi": 255,
+  "rotate": "auto",
+  "slant": 18.0,
+  "out": "work/blocks/saggi_italic_p303.png",
+  "blank_post": [
+   [
+    0,
+    0,
+    6000,
+    21
+   ]
+  ]
+ },
+ "saggi_italic_p310": {
+  "src": "sources/raw/bsb10944270/page0310.jpg",
+  "box": [
+   670,
+   885,
+   2400,
+   1925
+  ],
+  "ppi": 255,
+  "rotate": "auto",
+  "slant": 18.0,
+  "out": "work/blocks/saggi_italic_p310.png",
+  "blank_post": [
+   [
+    0,
+    0,
+    6000,
+    28
+   ]
+  ]
+ },
+ "saggi_italic_p311": {
+  "src": "sources/raw/bsb10944270/page0311.jpg",
+  "box": [
+   190,
+   1548,
+   1915,
+   2585
+  ],
+  "ppi": 255,
+  "rotate": "auto",
+  "slant": 18.0,
+  "out": "work/blocks/saggi_italic_p311.png",
+  "blank_post": [
+   [
+    0,
+    0,
+    6000,
+    22
+   ]
+  ]
+ }
+}
