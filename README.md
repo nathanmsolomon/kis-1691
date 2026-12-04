@@ -90,6 +90,9 @@ DOCUMENTATION.md).
 
 ## Changes
 
+- **1.1** (December 2026): no more ink wedges where two strokes nearly meet. The tracing step that restores faint
+  hairlines used to fill the narrow gap between close strokes, capping a stroke with a small
+  diamond or joining two strokes. Seven letters (italic r u à ù, roman P b è) lose such a wedge; nothing else changes.
 - **1.0** (December 2026): first release, the Saggi text roman and italic.
 
 ## Credits
