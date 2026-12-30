@@ -7,8 +7,8 @@ esperienze fatte nell'Accademia del Cimento* (Florence: Giovanni Filippo Cecchi,
 folio whose types are attributed to Nicholas Kis (Miklós Tótfalusi Kis, 1650–1702).
 
 The fonts are measured, not drawn. Every letter shape is the registered average of real
-impressions in the book, and every sidebearing is solved from the distances between
-printed neighbours. The same pipeline made Caslon 1734, Colines Gros-romain and Christoffel
+impressions in the book, and the sidebearings are solved from the distances between
+printed neighbours, with the repairs of section 4.3. The same pipeline made Caslon 1734, Colines Gros-romain and Christoffel
 1768 (github.com/nathanmsolomon).
 
 **The rule: measure, never invent.** A letter is in a font only when real impressions of
@@ -112,12 +112,23 @@ blanking was removed after it clipped the descenders of the last line.
   (Oßervazione, poßano), and a looped ſt distinct from the plain ſt (Antipariſtaſi,
   rimaſte). The one italic E (canvas 310) segmented badly and is left out.
 
+### 4.3 Spacing repairs and stand-ins (version 1.3)
+
+- **Repaired spacing.** Letters with few or misleading printed neighbours were loose or overlapped. The
+  roman B M P R and the italic r v M were respaced to agree with the rest of their font, è was given the
+  right side of e, and the italic figures were given equal white on both sides.
+- **Comma and full stop.** The compositor often set a thin space before them, and the solved spacing
+  included it (about a sixth of an em in the roman). That space is not part of the sort, so it was taken out.
+- **Stand-ins.** W and w are two V's or v's set close; J prints I in the roman and U prints V in the
+  italic, as printers did. The italic has no I, so it has no J. ' prints ’.
+- These changes were made in the finished fonts; a plain run of the scripts does not reproduce them.
+
 ## 5. Checks
 
 - **Fidelity**: the median IoU between each font glyph and its printed impressions, against
   the IoU of the impressions with each other: roman 0.886 (0.848), italic 0.878 (0.829).
   Lowest: roman è, à 0.82; italic 3 0.67 (a roman figure set in italic), A 0.81.
-- **Spacing**: roman 3,106 of 3,152 printed pairs fitted, rms 2.58 px at 600 ppi; italic
+- **Spacing** (as solved, before the repairs of 4.3): roman 3,106 of 3,152 printed pairs fitted, rms 2.58 px at 600 ppi; italic
   1,685 of 1,789, rms 1.96 px.
 - **Glyph checks** (`check_glyphs.py`), flags at release: roman Q (its long tail; correct)
   and à (a known false alarm); italic & (one impression) and ſſi (narrower than its letters:
@@ -131,9 +142,9 @@ blanking was removed after it clipped the descenders of the last line.
 See the catalogue (`specimen/Kis1691_catalogue.pdf`) for every glyph with its impression
 count.
 
-- **Roman (60 glyphs):** a–z without j k w x y; A–V without J; à è ì ò ù; ſ ſi ſſ ſſi ſt fi;
+- **Roman (60 glyphs, plus the stand-ins W w):** a–z without j k w x y; A–V without J; à è ì ò ù; ſ ſi ſſ ſſi ſt fi;
   , . ; : ? - ’. No figures.
-- **Italic (54 glyphs):** a–z without j k w x y; A C F G M T V; à è ò ù; ſ ſi ſſi ſt ff fi; &;
+- **Italic (54 glyphs, plus the stand-ins W w):** a–z without j k w x y; A C F G M T V; à è ò ù; ſ ſi ſſi ſt ff fi; &;
   0–9 (roman); , . ; - ’.
 
 ### Known weak glyphs

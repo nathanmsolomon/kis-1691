@@ -68,6 +68,7 @@
   box(width: 100%)[#align(center)[#text(font: "Kis 1691", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "?") #linebreak() #lab[U+003F · 1]]],
   box(width: 100%)[#align(center)[#text(font: "Kis 1691", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "’") #linebreak() #lab[U+2019 · 40]]])
 #v(2mm) #text(size: 8.5pt)[*Not in this font:* Z, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, !, (, ), &. (Absent from the blocks harvested so far.)]
+#v(1mm) #text(size: 8.5pt)[*Stand-ins, not sorts of the fount:* J prints I, W prints VV, w prints vv, ' prints ’.]
 #v(6mm)
 #block(breakable: false)[#heading(level: 2)[Text roman, Impression: 60 glyphs] #text(size: 8pt)[As above, but each glyph is the single most typical real impression. Body 23.8 pt.]]
 #grid(columns: 10, row-gutter: 2.5mm, column-gutter: 1mm,
@@ -132,6 +133,7 @@
   box(width: 100%)[#align(center)[#text(font: "Kis 1691 Impression", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "?") #linebreak() #lab[U+003F]]],
   box(width: 100%)[#align(center)[#text(font: "Kis 1691 Impression", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "’") #linebreak() #lab[U+2019]]])
 #v(2mm) #text(size: 8.5pt)[*Not in this font:* Z, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, !, (, ), &. (Absent from the blocks harvested so far.)]
+#v(1mm) #text(size: 8.5pt)[*Stand-ins, not sorts of the fount:* J prints I, W prints VV, w prints vv, ' prints ’.]
 #v(6mm)
 #block(breakable: false)[#heading(level: 2)[Text italic: 54 glyphs] #text(size: 8pt)[Magalotti, Saggi di naturali esperienze (Florence: Cecchi, 1691), Bayerische Staatsbibliothek copy, MDZ bsb10944270, canvases 300\-303, 310, 311 (the index). Body 23.7 pt.]]
 #grid(columns: 10, row-gutter: 2.5mm, column-gutter: 1mm,
@@ -189,7 +191,8 @@
   box(width: 100%)[#align(center)[#text(font: "Kis 1691", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", ".") #linebreak() #lab[U+002E · 38]]],
   box(width: 100%)[#align(center)[#text(font: "Kis 1691", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", ";") #linebreak() #lab[U+003B · 3]]],
   box(width: 100%)[#align(center)[#text(font: "Kis 1691", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "’") #linebreak() #lab[U+2019 · 31]]])
-#v(2mm) #text(size: 8.5pt)[*Not in this font:* B, D, E, H, I, L, N, O, P, Q, R, S, U, Z, ì, :, ?, !, (, ). (Absent from the blocks harvested so far.)]
+#v(2mm) #text(size: 8.5pt)[*Not in this font:* B, D, E, H, I, L, N, O, P, Q, R, S, Z, ì, :, ?, !, (, ). (Absent from the blocks harvested so far.)]
+#v(1mm) #text(size: 8.5pt)[*Stand-ins, not sorts of the fount:* U prints V, W prints VV, w prints vv, ' prints ’.]
 #v(6mm)
 #block(breakable: false)[#heading(level: 2)[Text italic, Impression: 54 glyphs] #text(size: 8pt)[As above, but each glyph is the single most typical real impression. Body 23.7 pt.]]
 #grid(columns: 10, row-gutter: 2.5mm, column-gutter: 1mm,
@@ -247,5 +250,6 @@
   box(width: 100%)[#align(center)[#text(font: "Kis 1691 Impression", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", ".") #linebreak() #lab[U+002E]]],
   box(width: 100%)[#align(center)[#text(font: "Kis 1691 Impression", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", ";") #linebreak() #lab[U+003B]]],
   box(width: 100%)[#align(center)[#text(font: "Kis 1691 Impression", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "’") #linebreak() #lab[U+2019]]])
-#v(2mm) #text(size: 8.5pt)[*Not in this font:* B, D, E, H, I, L, N, O, P, Q, R, S, U, Z, ì, :, ?, !, (, ). (Absent from the blocks harvested so far.)]
+#v(2mm) #text(size: 8.5pt)[*Not in this font:* B, D, E, H, I, L, N, O, P, Q, R, S, Z, ì, :, ?, !, (, ). (Absent from the blocks harvested so far.)]
+#v(1mm) #text(size: 8.5pt)[*Stand-ins, not sorts of the fount:* U prints V, W prints VV, w prints vv, ' prints ’.]
 #v(6mm)

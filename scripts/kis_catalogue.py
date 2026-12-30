@@ -32,13 +32,25 @@ def esc(s):
     return "".join("\\" + c if c in '\\#*_[]$@<>`"~=/+-' else c for c in s)
 
 
+STANDIN = {"J": "I", "U": "V", "W": "VV", "w": "vv", "'": "’"}  # typed letter -> what it prints, where the fount has no sort of its own
+
+
+def standins(path):
+    t = TTFont(path); c = t.getBestCmap(); out = []
+    for a, b in STANDIN.items():
+        if ord(a) in c and (c[ord(a)] == c.get(ord(b[0])) if len(b) == 1 else True):
+            out.append((a, b))
+    return out
+
+
 def inventory(path):
+    skip = {ord(a) for a, _ in standins(path)}
     t = TTFont(path)
     cmap = t.getBestCmap()
     rev = {g: chr(u) for u, g in cmap.items()}
     items = {}
     for u, g in sorted(cmap.items()):
-        if u in (0x20, 0x0303) or g == ".notdef":
+        if u in skip or u in (0x20, 0x0303) or g == ".notdef":
             continue
         items[g] = chr(u)
     if "GSUB" in t:
@@ -84,7 +96,8 @@ def main():
             src = ("As above, but each glyph is the single most typical real impression." if imp
                    else f"{SRC}, {pages}.")
             chars = set(items.values())
-            missing = [c for c in EXPECTED if c not in chars]
+            st = standins(os.path.join(ROOT, "fonts", f))
+            missing = [c for c in EXPECTED if c not in chars and c not in dict(st)]
             summary.append((h, len(items), missing))
             out.append(f'#block(breakable: false)[#heading(level: 2)[{esc(h)}: {len(items)} glyphs] #text(size: 8pt)[{esc(src)} Body {body} pt.]]')
             cells = []
@@ -97,6 +110,7 @@ def main():
             out.append("#grid(columns: 10, row-gutter: 2.5mm, column-gutter: 1mm,\n  " + ",\n  ".join(cells) + ")")
             ms = ", ".join(esc(c) for c in missing)
             out.append(f'#v(2mm) #text(size: 8.5pt)[*Not in this font:* {ms or "nothing"}. (Absent from the blocks harvested so far.)]')
+            out.append(f'#v(1mm) #text(size: 8.5pt)[*Stand-ins, not sorts of the fount:* {", ".join(esc(a) + " prints " + esc(b) for a, b in st)}.]')
             out.append("#v(6mm)")
     os.makedirs(os.path.join(ROOT, "specimen"), exist_ok=True)
     open(os.path.join(ROOT, "specimen", "catalogue.typ"), "w", encoding="utf-8", newline="\n").write("\n".join(out) + "\n")

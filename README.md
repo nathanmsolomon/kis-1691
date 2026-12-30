@@ -30,14 +30,15 @@ impressions; in both fonts it beats the overlap of the impressions with each oth
 
 The fonts are built from fifteen 12-line blocks of one book: nine pages of the main text
 (roman) and six pages of the index (italic). Nothing is invented: a letter is in a font
-only when real impressions of it exist in those blocks. The catalogue
+only when real impressions of it exist in those blocks. The only stand-ins are the printers' own: two v's or V's set
+close for w and W, I for J in the roman, V for U in the italic. The catalogue
 ([specimen/Kis1691_catalogue.pdf](specimen/Kis1691_catalogue.pdf)) shows every glyph, the
 number of impressions it was averaged from, and what each font lacks.
 
 - **Roman:** lower case without j, k, w, x, y (rare or absent in Italian); capitals A–V
-  without J (J and W do not occur in the harvested text); à è ì ò ù; long s with ſi, ſſ,
+  without J (J and W do not occur in the harvested text; they print as I and VV); à è ì ò ù; long s with ſi, ſſ,
   ſſi, ſt, fi; , . ; : ? - ’. **No figures.**
-- **Italic:** the same lower case; à è ò ù; capitals A, C, F, G, M, T, V only; &; ſi, ſſi,
+- **Italic:** the same lower case; à è ò ù; capitals A, C, F, G, M, T, V only (U prints as V, W as VV; there is no I, so no J); &; ſi, ſſi,
   ſt, ff, fi; , . ; - ’. Its figures are the **roman** oldstyle figures, which the book sets in
   italic text (the fount has no italic figures of its own), so they are upright in an
   italic font.
@@ -52,10 +53,10 @@ number of impressions it was averaged from, and what each font lacks.
 - Long s: type ſ (U+017F). The ligatures ſi, ſſ, ſſi, ſt, ff and fi, where a font has
   them, come from typing their letters (standard ligatures on).
 - In Microsoft Word, Font > Advanced > Ligatures: All.
-- Punctuation keeps the book's spacing. The compositor often set a thin space before a
-  comma or full stop, and the fonts measured it: the roman comma and full stop carry
-  about a sixth of an em on their left. Type them straight after the word (no space) to
-  get the book's look.
+- The compositor often set a thin space before a comma or full stop. Up to version 1.2 the
+  fonts carried that space; since 1.3 the comma and full stop sit close to the word. For the
+  book's look, type a thin space (about a sixth of an em) before them.
+- The typewriter apostrophe (') prints the book's ’.
 
 ## Installing
 
@@ -90,6 +91,11 @@ DOCUMENTATION.md).
 
 ## Changes
 
+- **1.3** (December 2026): spacing repaired. The italic figures no longer overlap; the roman and italic
+  comma and full stop, the roman apostrophe, B, M, P and R, and the italic r, v, M and è no longer stand loose or tight.
+  W and w can be typed (two V's or v's set close), as can J in the roman (I), U in the italic (V) and the
+  typewriter apostrophe. No existing letter changes shape. The x-height and capital height are now recorded in
+  the fonts. These changes were made in the finished fonts, so a plain run of the scripts does not reproduce them.
 - **1.2** (December 2026): six badly formed letters rebuilt in the regular fonts (roman O b e è, italic h n).
   Some averages had wrong letters, blotted or broken impressions among their copies; those copies are
   left out and the letter averaged again from the good ones, or taken from the only good one. No shape
