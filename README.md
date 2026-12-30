@@ -91,6 +91,9 @@ DOCUMENTATION.md).
 
 ## Changes
 
+- **1.3.1** (December 2026): the wide gap after the roman comma is closed. The W and w of the Impression roman had overlapping
+  outlines, which could leave small gaps in cutting or engraving software; each is now one outline.
+  The box shown for a missing character is an open box again, not a black one.
 - **1.3** (December 2026): spacing repaired. The italic figures no longer overlap; the roman and italic
   comma and full stop, the roman apostrophe, B, M, P and R, and the italic r, v, M and è no longer stand loose or tight.
   W and w can be typed (two V's or v's set close), as can J in the roman (I), U in the italic (V) and the

@@ -119,6 +119,7 @@ blanking was removed after it clipped the descenders of the last line.
   right side of e, and the italic figures were given equal white on both sides.
 - **Comma and full stop.** The compositor often set a thin space before them, and the solved spacing
   included it (about a sixth of an em in the roman). That space is not part of the sort, so it was taken out.
+  The wide gap on the right of the roman comma was closed in 1.3.1.
 - **Stand-ins.** W and w are two V's or v's set close; J prints I in the roman and U prints V in the
   italic, as printers did. The italic has no I, so it has no J. ' prints ’.
 - These changes were made in the finished fonts; a plain run of the scripts does not reproduce them.
